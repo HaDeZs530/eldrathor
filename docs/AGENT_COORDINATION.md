@@ -6,7 +6,7 @@
 
 | Role | Who | Owns |
 |------|-----|------|
-| **Design authority** | **Claude Design Chat** (claude.ai Project "IOS Game Design - Eldrathor") | Design discussion & locks with Anthony, design-doc + lock-doc edits, `docs/CLAUDE_BRIEFS/`, `docs/SESSION_LOG.md`, audits of shipped code against locks, priorities |
+| **Design authority** | **Claude Design Chat** (claude.ai Project "Eldrathor IOS Game Final") | Design discussion & locks with Anthony, design-doc + lock-doc edits, `docs/CLAUDE_BRIEFS/`, `docs/SESSION_LOG.md`, audits of shipped code against locks, priorities |
 | **Coder** | **Claude Code** (Desktop app Code tab / Cowork / cloud sessions) | All `app/` code, refactors, wiring assets, implementing briefs, committing doc files handed over by the Design Chat |
 | **Art / review** | **ChatGPT** | Illustrations per the Style Bible manifest; cold source reviews. No design locks, no briefs. Grok Bot retired 2026-09-19. |
 

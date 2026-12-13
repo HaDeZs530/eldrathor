@@ -4,7 +4,7 @@
 Eldrathor: a UI-based iOS RPG (Vite + React now; Capacitor iOS wrap later). The player (a "Veinbinder") directs a bonded party of 3 Adventurers on expeditions up a Worldvein-saturated mountain. Core loop: enter procedural fog-of-war territory map → explore/fight (auto-resolve, watchable) → harvest → extract/die/boss (map resets) → spend on permanent growth → re-enter stronger.
 
 ## Agent split (LOCKED 2026-09-11, supersedes the Boss/Claude split from earlier the same day)
-- **Claude Design Chat** (claude.ai Project "IOS Game Design - Eldrathor") = design authority: design discussion with Anthony, LOCKS, design-doc edits, briefs in `docs/CLAUDE_BRIEFS/`, session log, audits of code vs. locks.
+- **Claude Design Chat** (claude.ai Project "Eldrathor IOS Game Final") = design authority: design discussion with Anthony, LOCKS, design-doc edits, briefs in `docs/CLAUDE_BRIEFS/`, session log, audits of code vs. locks.
 - **Claude Code** (this agent) = **all coding** / implementation in `app/`, plus committing doc files handed over from the Design Chat.
 - **ChatGPT** = illustration/art generation (one asset per prompt, per the Style Bible manifest) and cold source review. Grok Bot is **retired** (2026-09-19). Older locks signed "Anthony + Boss" remain valid history.
 - Full workflow: `docs/AGENT_COORDINATION.md`. **Home sessions: start at `docs/CLAUDE_HOME_HANDOFF.md`.** Active tasks: `docs/CLAUDE_BRIEFS/`.
