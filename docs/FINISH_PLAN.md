@@ -34,7 +34,18 @@ The repo has 236 commits. The last one is dated 2026-09-21, so the build has bee
 
 Take these one at a time. Bring a ruling with a recommendation for each.
 
+### Decision 0: structural review (added 2026-12-13, Tony's call; comes first)
+
+Tony: the project sat for months, and the plan is a full structural review of everything built. Rebuilding the complete project and direction is fine if the review calls for it.
+
+- Inventory every system built, from the code (`app/src/`), the locks and `docs/SYSTEMS_INVENTORY.md`.
+- Give each system a verdict (keep, rework or cut), with the reason and what it costs to keep. Judge it against the code, the locks, how it plays, and whether it serves the game Tony wants now.
+- Review the NEVER list and the platform too. They are inputs to the review, not fixed outcomes.
+- Deliverable: one review doc in `docs/review/` in the repo, then a ruling on direction. Decisions 1 to 5 and the work list are re-ordered or rewritten from that ruling.
+
 ### Decision 1: the finish line
+
+*On hold until Decision 0 is done. On 2026-12-13 the design chat recommended iOS on TestFlight first, with Steam later from the same web build. Tony has not confirmed it, and the review will feed it.* Correction to the note below: design doc §7f already allows monetization that sells time, convenience or cosmetics, as long as all of it can also be bought with Worldvein. Only paying for power conflicts with the NEVER list.
 
 Is "finished" the locked iOS game on TestFlight, or the Steam-first blend?
 
@@ -90,7 +101,7 @@ PR #70 shipped the lock's 40-hex geometry, but only the 16 July facets are writt
 
 ## 3. Work list after the decisions
 
-Order assumes the locked iOS direction. Re-order after Decision 1 if it changes.
+Order assumes the locked iOS direction. On hold until Decision 0; re-order or rewrite from its ruling.
 
 1. Balance: turn the chosen curve into game numbers and one enforced test per wall.
 2. Gathering depth (or cuts).
